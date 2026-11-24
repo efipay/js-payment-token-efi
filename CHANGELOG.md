@@ -1,7 +1,11 @@
 Changelog
 =========
 
-[Release 3.5.0](https://github.com/efipay/js-payment-token-efi/releases/tag/3.5.0) ()
+[Release 3.5.1](https://github.com/efipay/js-payment-token-efi/releases/tag/3.5.1) (2026-11-23)
+----------------------------------------------------------------------------------------------
+* Atualizada regex de validação da bandeira Mastercard
+
+[Release 3.5.0](https://github.com/efipay/js-payment-token-efi/releases/tag/3.5.0) (2026-10-15)
 ----------------------------------------------------------------------------------------------
 * Atualizações em métodos para implementação do pagamento com 3DS
 
