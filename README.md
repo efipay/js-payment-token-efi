@@ -37,7 +37,7 @@ Esta biblioteca JavaScript permite uma solução segura e eficiente para manipul
 
 Para ilustrar a utilização desta biblioteca em um contexto prático, você pode conferir uma demonstração [neste link](https://efipay.github.io/js-payment-token-efi/).
 
-![Demonstração geerando um payment_token](https://sejaefi.link/rygrqiv3DR)
+![Demonstração geerando um payment_token](/assets/img/demonstracao.jpeg)
 
 ---
 

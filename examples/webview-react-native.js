@@ -107,7 +107,7 @@ const PaymentScreen = () => {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Efí Bank Payment Token Cartão</Text>
+      <Text style={styles.title}>Efí Payment Token Cartão</Text>
       <Button title="Enviar Dados para o WebView" onPress={sendPaymentDataToWebView} />
       <WebView
         ref={webViewRef}
